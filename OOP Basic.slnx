@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="filestream/filestream.vcxproj" Id="d0b86b6b-2eb2-413d-9b7e-01285cd5e426" />
+  <Project Path="Functors/Functors.vcxproj" Id="e352f4e9-ce89-4e1a-864d-7543ad0fc0fe" />
+  <Project Path="Inheritance and poly/Inheritance and poly.vcxproj" Id="497019ee-0685-43ee-ad72-341f2391d933" />
+  <Project Path="OOP Basic/OOP Basic.vcxproj" Id="417f8cb8-e4bd-48a2-a824-5b1821fa2904" />
+  <Project Path="Operators/Operators.vcxproj" Id="1f1d7d30-6f82-4b75-ad42-cd3aeaaf4d29" />
+</Solution>
